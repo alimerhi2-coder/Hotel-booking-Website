@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+</head>
+<body class="booking-page">
+
+<nav class="navbar">
+    <img src="logo.png" class="nav-logo" alt="Horizon Stay Group Logo">
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Hotels</a>
+        <a href="rooms.html">Rooms</a>
+    </div>
+</nav>
+
+<section class="section booking-section">
+    <h2>Reservation Page</h2>
+
+    <p id="roomInfo" class="booking-info"></p>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+
+        <label>Check-in Date</label>
+        <input type="date" required>
+
+        <input type="number" id="nights" placeholder="Number of Nights" min="1" required>
+
+        <h3 id="totalPrice">Total: $0</h3>
+
+        <button type="submit" class="btn-card">Confirm Booking</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Horizon Stay Group</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+</head>
+<body class="rooms-page">
+
+<nav class="navbar">
+    <img src="logo.png" class="nav-logo" alt="Horizon Stay Group Logo">
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Hotels</a>
+    </div>
+</nav>
+
+<section class="section">
+    <h2 id="title">Rooms</h2>
+
+    <div class="grid">
+
+        <div class="card room-card">
+            <span class="availability">Available</span>
+            <img id="img1" class="room-img" alt="Deluxe Room">
+            <h3>Deluxe Room</h3>
+            <p id="room1desc"></p>
+            <p id="room1price" class="room-price"></p>
+            <a id="book1" class="btn-card">Reserve Deluxe</a>
+        </div>
+
+        <div class="card room-card">
+            <span class="availability">Available</span>
+            <img id="img2" class="room-img" alt="Standard Room">
+            <h3>Standard Room</h3>
+            <p id="room2desc"></p>
+            <p id="room2price" class="room-price"></p>
+            <a id="book2" class="btn-card">Reserve Standard</a>
+        </div>
+
+    </div>
+</section>
+
+<div id="imgModal" class="modal">
+    <span class="close">&times;</span>
+    <img id="modalImg" class="modal-content" alt="Room Preview">
+</div>
+
+<footer>
+    <p>© 2026 Horizon Stay Group</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
